@@ -1,0 +1,13 @@
+Project DevOps: From Zero to Engineer
+
+Student: Maxwell Ademilua
+
+Day 1:
+- Created my DevOps workspace.
+- Installed Git.
+- Configured Git identity.
+- Learned basic terminal commands.
+- Created my first Git repository.
+
+Goal:
+Become employable as a DevOps Engineer within 12 months.
